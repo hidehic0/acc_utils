@@ -3,6 +3,12 @@
   "extends": [
     "config:recommended"
   ],
+  "minimumReleaseAge": "5 days",
+  "automerge": true,
+  "automergeSchedule": [
+    "at any time"
+  ],
+  "automergeType": "pr",
   "packageRules": [
     {
       "matchManagers": [
@@ -12,6 +18,15 @@
         "indirect"
       ],
       "enabled": true
+    },
+    {
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "automerge": false
     }
+  ],
+  "postUpdateOptions": [
+    "gomodTidy"
   ]
 }
