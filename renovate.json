@@ -9,7 +9,7 @@
     "at any time"
   ],
   "automergeType": "pr",
-  "platformAutomerge": false,
+  "platformAutomerge": true,
   "packageRules": [
     {
       "matchManagers": [
