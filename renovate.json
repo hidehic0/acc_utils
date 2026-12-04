@@ -29,5 +29,7 @@
   ],
   "postUpdateOptions": [
     "gomodTidy"
-  ]
+  ],
+  "prConcurrentLimit": 0,
+  "prHourlyLimit": 0
 }
