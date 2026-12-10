@@ -26,12 +26,12 @@ schema = 3
     hash = 'sha256-6Bp0jBZ6npvsYcKZGHHIUSVSTAMEyieweAX2YAKDjjg='
 
   [mod.'github.com/charmbracelet/bubbles']
-    version = 'v1.0.0'
-    hash = 'sha256-Vz9QgctlzJqggPwfi48Lbn38ZJXu3Y71byp5uuuzUvU='
+    version = 'v1.0.1'
+    hash = 'sha256-yrR32Sklp/35cqzPvmqQweu6xq94zhRxCbfgqP6PjYM='
 
   [mod.'github.com/charmbracelet/bubbletea']
-    version = 'v1.3.10'
-    hash = 'sha256-7wr85TLszu1CHNEMv+o4w+r24Z0xdzCgecPv+ZtRX/A='
+    version = 'v1.3.11'
+    hash = 'sha256-ifK4TCpEyVv9lqwHt6pTkY0D035qJo4Hfz5e1ojtGwA='
 
   [mod.'github.com/charmbracelet/colorprofile']
     version = 'v0.4.3'
@@ -42,12 +42,12 @@ schema = 3
     hash = 'sha256-fi5N0IXhSbbYHdSZFngCfpT4kdiEaKedqj8YpnlvX0o='
 
   [mod.'github.com/charmbracelet/lipgloss']
-    version = 'v1.1.0'
-    hash = 'sha256-RHsRT2EZ1nDOElxAK+6/DC9XAaGVjDTgPvRh3pyCfY4='
+    version = 'v1.1.1'
+    hash = 'sha256-5DxLc8vWXt3iTI8RCfczzm8E2YPlSrzZGnH8T4n87TM='
 
   [mod.'github.com/charmbracelet/ultraviolet']
-    version = 'v0.0.0-20261008173134-6b8d4baf91b4'
-    hash = 'sha256-1r9yJFWHGBJnT0SZEgrXqNdh8ggzCX6Us/Ui5n53hGI='
+    version = 'v0.0.0-20261204153200-39a299002c94'
+    hash = 'sha256-bYWWJ/4+Gg4+w3oVGWJiV25ZBFtFtWpvNvWLipheInU='
 
   [mod.'github.com/charmbracelet/x/ansi']
     version = 'v0.12.0'
@@ -138,8 +138,8 @@ schema = 3
     hash = 'sha256-exsN7AZ9kxJ+V5TK5XewgUVKAu3L0FqmNe95mlPMMSI='
 
   [mod.'golang.org/x/sys']
-    version = 'v0.50.0'
-    hash = 'sha256-3T1I5T5pgbQBxRhN9Q2Ajvsy1kJW9WM/uddR9cOUVNA='
+    version = 'v0.51.0'
+    hash = 'sha256-VwpekRCcFYNHyIV2SEU1sy4ws1DkDI19wj2zzkee6Sc='
 
   [mod.'golang.org/x/text']
     version = 'v0.44.0'
